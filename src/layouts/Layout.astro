@@ -15,7 +15,7 @@ const { site, page, path } = Astro.props;
     <link rel="canonical" href={page.seo.canonical} />
     {site.fonts.map((href) => (<link rel="stylesheet" href={href} />))}
   </head>
-  <body class={"page-" + page.key}>
+  <body class={page.bodyClass}>
     <Header site={site} path={path} />
     <main>
       <slot />

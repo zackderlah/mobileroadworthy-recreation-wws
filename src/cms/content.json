@@ -53,7 +53,8 @@
             "tag": "p",
             "runs": [
               {
-                "text": "Designed by "
+                "text": "Designed by ",
+                "style": ""
               },
               {
                 "text": "Working Websites ",
@@ -62,7 +63,8 @@
                 "style": "text-decoration:none;color:rgb(67, 170, 224)"
               },
               {
-                "text": "Powered by "
+                "text": "Powered by ",
+                "style": ""
               },
               {
                 "text": "WebWave",
@@ -99,7 +101,8 @@
             "tag": "p",
             "runs": [
               {
-                "text": "Inspections Station Licence No: 7998"
+                "text": "Inspections Station Licence No: 7998",
+                "style": ""
               }
             ]
           },
@@ -115,7 +118,8 @@
             "tag": "p",
             "runs": [
               {
-                "text": "ABN: 64 249 140 582"
+                "text": "ABN: 64 249 140 582",
+                "style": ""
               }
             ]
           },
@@ -131,7 +135,8 @@
             "tag": "p",
             "runs": [
               {
-                "text": "Ph: 0438 212 388"
+                "text": "Ph: 0438 212 388",
+                "style": ""
               }
             ]
           },
@@ -151,6 +156,7 @@
   "pageContent": {
     "/about-us": {
       "key": "aboutus",
+      "bodyClass": "page-aboutus",
       "seo": {
         "title": "About | Mobile Roadworthy Inspections Toowoomba",
         "description": "",
@@ -189,7 +195,8 @@
                   "tag": "h1",
                   "runs": [
                     {
-                      "text": "About Us"
+                      "text": "About Us",
+                      "style": ""
                     }
                   ]
                 }
@@ -203,7 +210,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "With over 100 years of combined knowledge and experience, we know just about everything there is to know about cars, trucks, motorbikes, trailers and campervans."
+                      "text": "With over 100 years of combined knowledge and experience, we know just about everything there is to know about cars, trucks, motorbikes, trailers and campervans.",
+                      "style": ""
                     }
                   ]
                 },
@@ -219,7 +227,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "When it comes to vehicle safety and roadworthy inspections, we know what problems to look for on all vehicle types, makes and models."
+                      "text": "When it comes to vehicle safety and roadworthy inspections, we know what problems to look for on all vehicle types, makes and models.",
+                      "style": ""
                     }
                   ]
                 },
@@ -235,7 +244,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "As a Mobile Roadworthy customer, you can be assured of receiving an accurate and reliable vehicle inspection report every time."
+                      "text": "As a Mobile Roadworthy customer, you can be assured of receiving an accurate and reliable vehicle inspection report every time.",
+                      "style": ""
                     }
                   ]
                 }
@@ -247,6 +257,7 @@
     },
     "/contact": {
       "key": "contact",
+      "bodyClass": "page-contact",
       "seo": {
         "title": "Contact | Mobile Roadworthy Inspections Toowoomba",
         "description": "Contact | Mobile Roadworthy's Toowoomba",
@@ -264,7 +275,8 @@
                   "tag": "h1",
                   "runs": [
                     {
-                      "text": "Contact Details"
+                      "text": "Contact Details",
+                      "style": ""
                     }
                   ]
                 },
@@ -333,7 +345,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Monday to Saturday"
+                      "text": "Monday to Saturday",
+                      "style": ""
                     }
                   ]
                 },
@@ -341,7 +354,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "6.00am to 5.00pm"
+                      "text": "6.00am to 5.00pm",
+                      "style": ""
                     }
                   ]
                 },
@@ -506,7 +520,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Toowoomba"
+                      "text": "Toowoomba",
+                      "style": ""
                     }
                   ]
                 },
@@ -552,7 +567,8 @@
                   "tag": "h2",
                   "runs": [
                     {
-                      "text": "Enquiries"
+                      "text": "Enquiries",
+                      "style": ""
                     }
                   ]
                 }
@@ -616,6 +632,7 @@
     },
     "/": {
       "key": "home",
+      "bodyClass": "page-home",
       "seo": {
         "title": "Mobile Safety and Roadworthy Inspections Toowoomba",
         "description": "Need a roadworthy certificate for your car, truck, trailer or caravan? Call 0438 212 388 and book a roadworthy inspection with Mobile Roadworthys Toowoomba.",
@@ -697,7 +714,8 @@
                   "tag": "h2",
                   "runs": [
                     {
-                      "text": "Safety and Roadworthy Certificates"
+                      "text": "Safety and Roadworthy Certificates",
+                      "style": ""
                     }
                   ]
                 },
@@ -713,7 +731,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "In Queensland, a Roadworthy Certificate is now referred to as a Safety Certificate by the Department of Transport and Main Roads."
+                      "text": "In Queensland, a Roadworthy Certificate is now referred to as a Safety Certificate by the Department of Transport and Main Roads.",
+                      "style": ""
                     }
                   ]
                 },
@@ -729,7 +748,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "We issue Safety Certificates after a vehicle passes a safety inspection. A Safety Certificate covers basic things and offers buyers better protection by ensuring that vehicles being offered for sale, disposal, new registration or re-registration are safe to operate."
+                      "text": "We issue Safety Certificates after a vehicle passes a safety inspection. A Safety Certificate covers basic things and offers buyers better protection by ensuring that vehicles being offered for sale, disposal, new registration or re-registration are safe to operate.",
+                      "style": ""
                     }
                   ]
                 },
@@ -764,56 +784,64 @@
                     {
                       "runs": [
                         {
-                          "text": "Seats and Restraints"
+                          "text": "Seats and Restraints",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Lights and Electrical Equipment"
+                          "text": "Lights and Electrical Equipment",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Body and Chassis"
+                          "text": "Body and Chassis",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Brakes"
+                          "text": "Brakes",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Steering and Suspension"
+                          "text": "Steering and Suspension",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Wheels and Tyres"
+                          "text": "Wheels and Tyres",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Windscreen and Windows"
+                          "text": "Windscreen and Windows",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": "Exhaust Emissions"
+                          "text": "Exhaust Emissions",
+                          "style": ""
                         }
                       ]
                     }
@@ -831,7 +859,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Certiﬁcates for private vehicle owners are valid for 2 months or 2,000km (whichever comes ﬁrst) from the date of issue."
+                      "text": "Certiﬁcates for private vehicle owners are valid for 2 months or 2,000km (whichever comes ﬁrst) from the date of issue.",
+                      "style": ""
                     }
                   ]
                 }
@@ -856,7 +885,8 @@
                   "tag": "h2",
                   "runs": [
                     {
-                      "text": "We Come to You!"
+                      "text": "We Come to You!",
+                      "style": ""
                     }
                   ]
                 },
@@ -872,7 +902,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "We’re mobile, so we will travel to your home or business premises to do a roadworthy inspection. We also have the ability to perform onsite vehicle repairs to correct any minor defects found during the course of your roadworthy inspection. This may eliminate the need to have your vehicle re-inspected at a later date if you choose to have the repairs performed elsewhere."
+                      "text": "We’re mobile, so we will travel to your home or business premises to do a roadworthy inspection. We also have the ability to perform onsite vehicle repairs to correct any minor defects found during the course of your roadworthy inspection. This may eliminate the need to have your vehicle re-inspected at a later date if you choose to have the repairs performed elsewhere.",
+                      "style": ""
                     }
                   ]
                 }
@@ -896,6 +927,7 @@
     },
     "/vehicle-safety-inspection-services": {
       "key": "vehiclesafetyinspectionservices",
+      "bodyClass": "page-vehiclesafetyinspectionservices",
       "seo": {
         "title": "Vehicle Safety Inspection Services | Toowoomba",
         "description": "Mobile Roadworthy's in Toowoomba offer a quick and convenient way to obtain roadworthy and other certificates of inspection for all types of vehicles and machinery. Call 0438 212 388 to arrange an onsite inspection.",
@@ -913,7 +945,8 @@
                   "tag": "h1",
                   "runs": [
                     {
-                      "text": "Mobile vehicle safety inspections and certificates"
+                      "text": "Mobile vehicle safety inspections and certificates",
+                      "style": ""
                     }
                   ]
                 }
@@ -932,7 +965,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Whether you need just one, or a fleet of vehicles checked, Mobile Roadworthy make it very easy and convenient for you to obtain your vehicle Safety Certificates and machinery Certificate of Inspections by offering professional mobile inspections at your premises or nominated location."
+                      "text": "Whether you need just one, or a fleet of vehicles checked, Mobile Roadworthy make it very easy and convenient for you to obtain your vehicle Safety Certificates and machinery Certificate of Inspections by offering professional mobile inspections at your premises or nominated location.",
+                      "style": ""
                     }
                   ]
                 }
@@ -968,7 +1002,8 @@
                   "tag": "h2",
                   "runs": [
                     {
-                      "text": "Safety and Roadworthy Certificates"
+                      "text": "Safety and Roadworthy Certificates",
+                      "style": ""
                     }
                   ]
                 },
@@ -984,57 +1019,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "You will need to display your Safety/Roadworthy Certificate on your registered light vehicle when:"
-                    }
-                  ]
-                },
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": " "
-                    }
-                  ]
-                },
-                {
-                  "tag": "ul",
-                  "items": [
-                    {
-                      "runs": [
-                        {
-                          "text": "Selling your car"
-                        }
-                      ]
-                    },
-                    {
-                      "runs": [
-                        {
-                          "text": "list the vehicle for sale online"
-                        }
-                      ]
-                    },
-                    {
-                      "runs": [
-                        {
-                          "text": "place the vehicle in public offering it for sale"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": " "
-                    }
-                  ]
-                },
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "Unregistered, second hand and registered interstate vehicles must have a Safety Certificate as part of the registration process. This includes:"
+                      "text": "You will need to display your Safety/Roadworthy Certificate on your registered light vehicle when:",
+                      "style": ""
                     }
                   ]
                 },
@@ -1052,65 +1038,134 @@
                     {
                       "runs": [
                         {
-                          "text": " "
-                        },
-                        {
-                          "text": "Cars and light commercial vehicles up to and including 4.5t RGVM"
-                        },
-                        {
-                          "text": " "
+                          "text": "Selling your car",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": " "
-                        },
-                        {
-                          "text": "Motorbikes"
-                        },
-                        {
-                          "text": " "
+                          "text": "list the vehicle for sale online",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": " "
+                          "text": "place the vehicle in public offering it for sale",
+                          "style": ""
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Unregistered, second hand and registered interstate vehicles must have a Safety Certificate as part of the registration process. This includes:",
+                      "style": ""
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": " ",
+                          "style": ""
                         },
                         {
-                          "text": "Caravans and trailers over .75t ATM up to and including 3.5t ATM"
+                          "text": "Cars and light commercial vehicles up to and including 4.5t RGVM",
+                          "style": ""
                         },
                         {
-                          "text": " "
+                          "text": " ",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": " "
+                          "text": " ",
+                          "style": ""
                         },
                         {
-                          "text": "Caravans and trailers over 3.5t ATM up to and including 10t ATM"
+                          "text": "Motorbikes",
+                          "style": ""
                         },
                         {
-                          "text": " "
+                          "text": " ",
+                          "style": ""
                         }
                       ]
                     },
                     {
                       "runs": [
                         {
-                          "text": " "
+                          "text": " ",
+                          "style": ""
                         },
                         {
-                          "text": "Trucks over 4.50t gross vehicle mass (GVM) up to 61t"
+                          "text": "Caravans and trailers over .75t ATM up to and including 3.5t ATM",
+                          "style": ""
                         },
                         {
-                          "text": " "
+                          "text": " ",
+                          "style": ""
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " ",
+                          "style": ""
+                        },
+                        {
+                          "text": "Caravans and trailers over 3.5t ATM up to and including 10t ATM",
+                          "style": ""
+                        },
+                        {
+                          "text": " ",
+                          "style": ""
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " ",
+                          "style": ""
+                        },
+                        {
+                          "text": "Trucks over 4.50t gross vehicle mass (GVM) up to 61t",
+                          "style": ""
+                        },
+                        {
+                          "text": " ",
+                          "style": ""
                         }
                       ]
                     }
@@ -1126,7 +1181,8 @@
                   "tag": "h2",
                   "runs": [
                     {
-                      "text": "Certificates of Inspection - COI"
+                      "text": "Certificates of Inspection - COI",
+                      "style": ""
                     }
                   ]
                 },
@@ -1142,7 +1198,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Certificate of Inspection (COI) vehicles registered in Queensland may need to have a periodic or programmed inspection to check minimum vehicle safety standards."
+                      "text": "Certificate of Inspection (COI) vehicles registered in Queensland may need to have a periodic or programmed inspection to check minimum vehicle safety standards.",
+                      "style": ""
                     }
                   ]
                 },
@@ -1158,7 +1215,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "A COI is issued when the vehicle passes the inspection. Owners of registered COI vehicles must have a current COI at all times. You will not be able to renew your registration until you have a current COI, so it pays to plan to have your vehicle checked for defects and book the inspection before the expiry date."
+                      "text": "A COI is issued when the vehicle passes the inspection. Owners of registered COI vehicles must have a current COI at all times. You will not be able to renew your registration until you have a current COI, so it pays to plan to have your vehicle checked for defects and book the inspection before the expiry date.",
+                      "style": ""
                     }
                   ]
                 },
@@ -1174,7 +1232,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "The vehicle must be presented in a clean condition and free of excessive grease to ensure the components can be inspected."
+                      "text": "The vehicle must be presented in a clean condition and free of excessive grease to ensure the components can be inspected.",
+                      "style": ""
                     }
                   ]
                 },
@@ -1190,7 +1249,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "The vehicle should be checked for defects and have any necessary repairs completed before presentation for a COI to prevent the need for a re-inspection."
+                      "text": "The vehicle should be checked for defects and have any necessary repairs completed before presentation for a COI to prevent the need for a re-inspection.",
+                      "style": ""
                     }
                   ]
                 }
@@ -1209,7 +1269,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "How long will the inspection take?"
+                      "text": "How long will the inspection take?",
+                      "style": ""
                     }
                   ]
                 },
@@ -1225,7 +1286,8 @@
                   "tag": "p",
                   "runs": [
                     {
-                      "text": "Our Safety Certificate inspections take approximately 30 minutes. At the completion of the inspection, a detailed written report will be issued. If the vehicle fails the safety inspection, you have 14 days to rectify the problem and call us back out for a free re-inspection."
+                      "text": "Our Safety Certificate inspections take approximately 30 minutes. At the completion of the inspection, a detailed written report will be issued. If the vehicle fails the safety inspection, you have 14 days to rectify the problem and call us back out for a free re-inspection.",
+                      "style": ""
                     }
                   ]
                 }
