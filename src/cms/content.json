@@ -3,10 +3,6 @@
     "name": "Mobile Safety and Roadworthy Inspections Toowoomba",
     "header": [
       {
-        "type": "box",
-        "cls": "o o-h-element_3"
-      },
-      {
         "type": "menu",
         "cls": "o o-h-element_2",
         "items": [
@@ -645,12 +641,6 @@
         {
           "cls": "band b-home-0",
           "objects": [
-            {
-              "type": "image",
-              "cls": "o o-home-element_4",
-              "src": "/assets/23aa3e-Footer_background.webp",
-              "alt": "Mobile Roadworthy Inpection Service Toowoomba"
-            },
             {
               "type": "text",
               "cls": "o o-home-element_8",
