@@ -157,6 +157,7 @@
     "/about-us": {
       "key": "aboutus",
       "bodyClass": "page-aboutus",
+      "footerClass": "site-footer f-aboutus",
       "seo": {
         "title": "About | Mobile Roadworthy Inspections Toowoomba",
         "description": "",
@@ -258,6 +259,7 @@
     "/contact": {
       "key": "contact",
       "bodyClass": "page-contact",
+      "footerClass": "site-footer f-contact",
       "seo": {
         "title": "Contact | Mobile Roadworthy Inspections Toowoomba",
         "description": "Contact | Mobile Roadworthy's Toowoomba",
@@ -633,6 +635,7 @@
     "/": {
       "key": "home",
       "bodyClass": "page-home",
+      "footerClass": "site-footer f-home",
       "seo": {
         "title": "Mobile Safety and Roadworthy Inspections Toowoomba",
         "description": "Need a roadworthy certificate for your car, truck, trailer or caravan? Call 0438 212 388 and book a roadworthy inspection with Mobile Roadworthys Toowoomba.",
@@ -928,6 +931,7 @@
     "/vehicle-safety-inspection-services": {
       "key": "vehiclesafetyinspectionservices",
       "bodyClass": "page-vehiclesafetyinspectionservices",
+      "footerClass": "site-footer f-vehiclesafetyinspectionservices",
       "seo": {
         "title": "Vehicle Safety Inspection Services | Toowoomba",
         "description": "Mobile Roadworthy's in Toowoomba offer a quick and convenient way to obtain roadworthy and other certificates of inspection for all types of vehicles and machinery. Call 0438 212 388 to arrange an onsite inspection.",

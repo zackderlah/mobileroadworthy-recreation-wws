@@ -42,7 +42,7 @@
 .o-aboutus-element_12 > :nth-child(3){font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(4){font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(5){font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
-.page-aboutus .site-footer{height:320.8px}
+.site-footer.f-aboutus{height:320.8px}
 .b-contact-0{display:block;position:relative;height:995.2px}
 .o-contact-element_20{display:block;position:absolute;top:103.2px;height:732px;left:calc(50% + 63.2px);width:376px;z-index:7}
 .o-contact-element_20{padding:8px 0px 0px 0px;box-sizing:border-box}
@@ -101,7 +101,7 @@
 .o-contact-element_19 .ff-4{position:absolute;left:0px;top:329.6px;width:440px;height:131.2px;margin:0;box-sizing:border-box;background-color:rgb(247, 247, 247);border-width:0px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:8px 0px 8px 0px;font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0}
 .o-contact-element_19 .fl-4{position:absolute;left:0px;top:296.8px;width:440px;height:24.8px;margin:0;box-sizing:border-box;font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0;padding-top:8px;display:block}
 .o-contact-element_19 .fs{position:absolute;left:186.4px;top:468.8px;width:67.2px;height:34.4px;margin:0;box-sizing:border-box;background-color:rgba(252, 252, 252, 0);border-width:0.8px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:0px;padding:8px 16px 8px 16px;font-family:Geneva, sans-serif;font-size:14.4px;line-height:16.8px;font-weight:400;color:rgb(67, 170, 224);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.page-contact .site-footer{height:320.8px}
+.site-footer.f-contact{height:320.8px}
 .b-home-0{display:block;position:relative;height:396px}
 .b-home-1{display:block;position:relative;height:328px}
 .b-home-2{display:block;position:relative;height:608px}
@@ -146,7 +146,7 @@
 .o-home-element_10{display:flex;position:absolute;top:0px;height:64px;left:calc(50% + -440px);width:200px;z-index:5;background-color:rgb(252, 252, 252);border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(67, 170, 224)}
 .o-home-element_10{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_10{font-family:Geneva, sans-serif;font-size:24px;line-height:28.8px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-home .site-footer{height:320.8px}
+.site-footer.f-home{height:320.8px}
 .b-vehiclesafetyinspectionservices-0{display:block;position:relative;height:146.4px}
 .b-vehiclesafetyinspectionservices-1{display:block;position:relative;height:122.4px}
 .b-vehiclesafetyinspectionservices-2{display:block;position:relative;height:256.8px}
@@ -195,7 +195,7 @@
 .o-vehiclesafetyinspectionservices-element_29{display:flex;position:absolute;top:0px;height:64px;left:calc(50% + -400px);width:200px;z-index:5;background-color:rgb(252, 252, 252);border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:1.6px}
 .o-vehiclesafetyinspectionservices-element_29{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-vehiclesafetyinspectionservices-element_29{font-family:Geneva, sans-serif;font-size:24px;line-height:28.8px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-vehiclesafetyinspectionservices .site-footer{height:320.8px}
+.site-footer.f-vehiclesafetyinspectionservices{height:320.8px}
 .site-footer{position:relative}
 @media (max-width: 1199px){
 .o-h-element_3{display:block;position:absolute;top:0px;height:100px;left:0;width:100%;z-index:-99986;background-color:rgb(255, 255, 255)}
@@ -238,7 +238,7 @@
 .o-aboutus-element_12 > :nth-child(3){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(4){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(5){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
-.page-aboutus .site-footer{height:399px}
+.site-footer.f-aboutus{height:399px}
 .b-contact-0{display:block;position:relative;height:1805px}
 .o-contact-element_20{display:block;position:absolute;top:747px;height:908px;left:calc(50% + -442px);width:700px;z-index:7}
 .o-contact-element_20{padding:10px 10px 10px 0px;box-sizing:border-box}
@@ -297,7 +297,7 @@
 .o-contact-element_19 .ff-4{position:absolute;left:0px;top:372px;width:700px;height:154px;margin:0;box-sizing:border-box;background-color:rgb(247, 247, 247);border-width:0px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0}
 .o-contact-element_19 .fl-4{position:absolute;left:0px;top:331px;width:700px;height:31px;margin:0;box-sizing:border-box;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0;padding-top:10px;display:block}
 .o-contact-element_19 .fs{position:absolute;left:308px;top:536px;width:84px;height:43px;margin:0;box-sizing:border-box;background-color:rgba(252, 252, 252, 0);border-width:1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:0px;padding:10px 20px 10px 20px;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(67, 170, 224);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.page-contact .site-footer{height:399px}
+.site-footer.f-contact{height:399px}
 .b-home-0{display:block;position:relative;height:300px}
 .b-home-1{display:block;position:relative;height:409px}
 .b-home-2{display:block;position:relative;height:1033px}
@@ -342,7 +342,7 @@
 .o-home-element_10{display:flex;position:absolute;top:0px;height:80px;left:calc(50% + -350px);width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224)}
 .o-home-element_10{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_10{font-family:Geneva, sans-serif;font-size:30px;line-height:36px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-home .site-footer{height:399px}
+.site-footer.f-home{height:399px}
 .b-vehiclesafetyinspectionservices-0{display:block;position:relative;height:150px}
 .b-vehiclesafetyinspectionservices-1{display:block;position:relative;height:154px}
 .b-vehiclesafetyinspectionservices-2{display:block;position:relative;height:420px}
@@ -391,7 +391,7 @@
 .o-vehiclesafetyinspectionservices-element_29{display:flex;position:absolute;top:0px;height:80px;left:calc(50% + -350px);width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:2px}
 .o-vehiclesafetyinspectionservices-element_29{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-vehiclesafetyinspectionservices-element_29{font-family:Geneva, sans-serif;font-size:30px;line-height:36px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-vehiclesafetyinspectionservices .site-footer{height:399px}
+.site-footer.f-vehiclesafetyinspectionservices{height:399px}
 .site-footer{position:relative}
 }
 @media (max-width: 1023px){
@@ -435,7 +435,7 @@
 .o-aboutus-element_12 > :nth-child(3){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(4){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(5){font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
-.page-aboutus .site-footer{height:399px}
+.site-footer.f-aboutus{height:399px}
 .b-contact-0{display:block;position:relative;height:1805px}
 .o-contact-element_20{display:block;position:absolute;top:747px;height:908px;right:-2px;left:auto;width:700px;z-index:7}
 .o-contact-element_20{padding:10px 10px 10px 0px;box-sizing:border-box}
@@ -494,7 +494,7 @@
 .o-contact-element_19 .ff-4{position:absolute;left:0px;top:372px;width:700px;height:154px;margin:0;box-sizing:border-box;background-color:rgb(247, 247, 247);border-width:0px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0}
 .o-contact-element_19 .fl-4{position:absolute;left:0px;top:331px;width:700px;height:31px;margin:0;box-sizing:border-box;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0;padding-top:10px;display:block}
 .o-contact-element_19 .fs{position:absolute;left:308px;top:536px;width:84px;height:43px;margin:0;box-sizing:border-box;background-color:rgba(252, 252, 252, 0);border-width:1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:0px;padding:10px 20px 10px 20px;font-family:Geneva, sans-serif;font-size:18px;line-height:21px;font-weight:400;color:rgb(67, 170, 224);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.page-contact .site-footer{height:399px}
+.site-footer.f-contact{height:399px}
 .b-home-0{display:block;position:relative;height:300px}
 .b-home-1{display:block;position:relative;height:409px}
 .b-home-2{display:block;position:relative;height:1033px}
@@ -539,7 +539,7 @@
 .o-home-element_10{display:flex;position:absolute;top:0px;height:80px;left:34px;width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224)}
 .o-home-element_10{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_10{font-family:Geneva, sans-serif;font-size:30px;line-height:36px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-home .site-footer{height:399px}
+.site-footer.f-home{height:399px}
 .b-vehiclesafetyinspectionservices-0{display:block;position:relative;height:150px}
 .b-vehiclesafetyinspectionservices-1{display:block;position:relative;height:154px}
 .b-vehiclesafetyinspectionservices-2{display:block;position:relative;height:420px}
@@ -588,7 +588,7 @@
 .o-vehiclesafetyinspectionservices-element_29{display:flex;position:absolute;top:0px;height:80px;left:34px;width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:2px}
 .o-vehiclesafetyinspectionservices-element_29{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-vehiclesafetyinspectionservices-element_29{font-family:Geneva, sans-serif;font-size:30px;line-height:36px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-vehiclesafetyinspectionservices .site-footer{height:399px}
+.site-footer.f-vehiclesafetyinspectionservices{height:399px}
 .site-footer{position:relative}
 }
 @media (max-width: 767px){
@@ -630,7 +630,7 @@
 .o-aboutus-element_12 > :nth-child(3){font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(4){font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_12 > :nth-child(5){font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0px;margin-bottom:0px}
-.page-aboutus .site-footer{height:355px}
+.site-footer.f-aboutus{height:355px}
 .b-contact-0{display:block;position:relative;height:1687px}
 .o-contact-element_20{display:block;position:absolute;top:749px;height:838px;left:calc(50% + -175px);width:351px;z-index:7}
 .o-contact-element_20{padding:10px 10px 10px 0px;box-sizing:border-box}
@@ -689,7 +689,7 @@
 .o-contact-element_19 .ff-4{position:absolute;left:0px;top:356px;width:351px;height:138px;margin:0;box-sizing:border-box;background-color:rgb(247, 247, 247);border-width:0px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0}
 .o-contact-element_19 .fl-4{position:absolute;left:0px;top:317px;width:351px;height:29px;margin:0;box-sizing:border-box;font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(125, 125, 125);text-align:left;margin-top:0;margin-bottom:0;padding-top:10px;display:block}
 .o-contact-element_19 .fs{position:absolute;left:136px;top:504px;width:79px;height:41px;margin:0;box-sizing:border-box;background-color:rgba(252, 252, 252, 0);border-width:1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:0px;padding:10px 20px 10px 20px;font-family:Geneva, sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(67, 170, 224);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.page-contact .site-footer{height:355px}
+.site-footer.f-contact{height:355px}
 .b-home-0{display:block;position:relative;height:200px}
 .b-home-1{display:block;position:relative;height:471px}
 .b-home-2{display:block;position:relative;height:945px}
@@ -734,7 +734,7 @@
 .o-home-element_10{display:flex;position:absolute;top:0px;height:60px;left:20px;width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224)}
 .o-home-element_10{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_10{font-family:Geneva, sans-serif;font-size:22px;line-height:26px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-home .site-footer{height:355px}
+.site-footer.f-home{height:355px}
 .b-vehiclesafetyinspectionservices-0{display:block;position:relative;height:134px}
 .b-vehiclesafetyinspectionservices-1{display:block;position:relative;height:203px}
 .b-vehiclesafetyinspectionservices-2{display:block;position:relative;height:271px}
@@ -783,6 +783,6 @@
 .o-vehiclesafetyinspectionservices-element_29{display:flex;position:absolute;top:0px;height:60px;left:20px;width:250px;z-index:5;background-color:rgb(252, 252, 252);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(67, 170, 224);border-radius:2px}
 .o-vehiclesafetyinspectionservices-element_29{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-vehiclesafetyinspectionservices-element_29{font-family:Geneva, sans-serif;font-size:22px;line-height:26px;font-weight:400;color:rgb(67, 170, 224);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.page-vehiclesafetyinspectionservices .site-footer{height:355px}
+.site-footer.f-vehiclesafetyinspectionservices{height:355px}
 .site-footer{position:relative}
 }
