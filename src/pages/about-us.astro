@@ -1,0 +1,14 @@
+---
+import cms from "../cms/content.json";
+import Layout from "../layouts/Layout.astro";
+import Obj from "../components/Obj.astro";
+
+const page = cms.pageContent["/about-us"];
+---
+<Layout site={cms.site} page={page} path="/about-us">
+  {page.sections.map((s) => (
+    <section class={s.cls}>
+      {s.objects.map((o) => (<Obj o={o} path="/about-us" />))}
+    </section>
+  ))}
+</Layout>

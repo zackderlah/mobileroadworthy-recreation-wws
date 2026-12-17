@@ -1,0 +1,9 @@
+---
+import Obj from "./Obj.astro";
+const { site, path } = Astro.props;
+---
+<header class="site-header">
+  <section class="band band-header">
+    {site.header.map((o) => (<Obj o={o} path={path} />))}
+  </section>
+</header>

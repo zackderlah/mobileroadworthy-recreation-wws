@@ -1,0 +1,1251 @@
+{
+  "site": {
+    "name": "Mobile Safety and Roadworthy Inspections Toowoomba",
+    "header": [
+      {
+        "type": "box",
+        "cls": "o o-h-element_3"
+      },
+      {
+        "type": "menu",
+        "cls": "o o-h-element_2",
+        "items": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Services",
+            "href": "/vehicle-safety-inspection-services"
+          },
+          {
+            "label": "About Us",
+            "href": "/about-us"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "icon": "/assets/icon-986d6b2dc3.svg"
+      },
+      {
+        "type": "bgimage",
+        "cls": "o o-h-element_1",
+        "src": "/assets/247b00-mobile-roadworthys-edited-black-kydtqfaz.svg",
+        "alt": "",
+        "href": "/"
+      },
+      {
+        "type": "button",
+        "cls": "o o-h-element_86 btn",
+        "label": "0438 212 388",
+        "href": "tel:0438 212 388",
+        "target": "_self"
+      }
+    ],
+    "footer": [
+      {
+        "type": "text",
+        "cls": "o o-f-element_97",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Designed by "
+              },
+              {
+                "text": "Working Websites ",
+                "href": "https://www.workingwebsites.net.au",
+                "target": "_blank",
+                "style": "text-decoration:none;color:rgb(67, 170, 224)"
+              },
+              {
+                "text": "Powered by "
+              },
+              {
+                "text": "WebWave",
+                "href": "https://webwave.com.au",
+                "target": "_blank",
+                "style": "text-decoration:none;color:rgb(67, 170, 224)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-element_7",
+        "blocks": [
+          {
+            "tag": "h2",
+            "runs": [
+              {
+                "text": "Mobile Roadworthys Toowoomba",
+                "style": "color:rgb(255, 255, 255)"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Inspections Station Licence No: 7998"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "ABN: 64 249 140 582"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Ph: 0438 212 388"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": []
+  },
+  "pageContent": {
+    "/about-us": {
+      "key": "aboutus",
+      "seo": {
+        "title": "About | Mobile Roadworthy Inspections Toowoomba",
+        "description": "",
+        "canonical": "https://mobileroadworthytoowoomba.au/about-us"
+      },
+      "sections": [
+        {
+          "cls": "band b-aboutus-0",
+          "objects": [
+            {
+              "type": "image",
+              "cls": "o o-aboutus-element_13",
+              "src": "/assets/5502d0-steve-inspecting-truck-2.webp",
+              "alt": "About Mobile Roadworthys Toowoomba"
+            }
+          ]
+        },
+        {
+          "cls": "band b-aboutus-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-aboutus-group_6"
+            },
+            {
+              "type": "image",
+              "cls": "o o-aboutus-element_99",
+              "src": "/assets/84c80d-truck-roadworthy-inspection.jpg",
+              "alt": "steven seefeld Mobile Roadworthys"
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_11",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "About Us"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_12",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "With over 100 years of combined knowledge and experience, we know just about everything there is to know about cars, trucks, motorbikes, trailers and campervans."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "When it comes to vehicle safety and roadworthy inspections, we know what problems to look for on all vehicle types, makes and models."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "As a Mobile Roadworthy customer, you can be assured of receiving an accurate and reliable vehicle inspection report every time."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "/contact": {
+      "key": "contact",
+      "seo": {
+        "title": "Contact | Mobile Roadworthy Inspections Toowoomba",
+        "description": "Contact | Mobile Roadworthy's Toowoomba",
+        "canonical": "https://mobileroadworthytoowoomba.au/contact"
+      },
+      "sections": [
+        {
+          "cls": "band b-contact-0",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-contact-element_20",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Contact Details"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/icon-8ed288b8b3.svg"
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Business Hours",
+                      "style": "font-weight:700;color:rgb(51, 51, 51)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Monday to Saturday"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "6.00am to 5.00pm"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/icon-14a119cd2b.svg"
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Phone",
+                      "style": "font-weight:700;color:rgb(51, 51, 51)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "0438 212 388",
+                      "href": "tel:0438 212 388",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(67, 170, 224)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/icon-2afaded874.svg"
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Service Area",
+                      "style": "font-weight:700;color:rgb(51, 51, 51)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Toowoomba"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-element_85",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Enquiries"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "cls": "o o-contact-element_19",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "Name*",
+                  "name": "name",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-1",
+                  "fcls": "ff-1",
+                  "tag": "input",
+                  "type": "tel",
+                  "label": "Phone*",
+                  "name": "phone",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-2",
+                  "fcls": "ff-2",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Email*",
+                  "name": "email",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-3",
+                  "fcls": "ff-3",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "Company Name",
+                  "name": "company-name",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-4",
+                  "fcls": "ff-4",
+                  "tag": "textarea",
+                  "type": "textarea",
+                  "label": "Your Enquiry*",
+                  "name": "your-enquiry",
+                  "required": false
+                }
+              ],
+              "submit": "Send"
+            }
+          ]
+        }
+      ]
+    },
+    "/": {
+      "key": "home",
+      "seo": {
+        "title": "Mobile Safety and Roadworthy Inspections Toowoomba",
+        "description": "Need a roadworthy certificate for your car, truck, trailer or caravan? Call 0438 212 388 and book a roadworthy inspection with Mobile Roadworthys Toowoomba.",
+        "canonical": "https://mobileroadworthytoowoomba.au/"
+      },
+      "sections": [
+        {
+          "cls": "band b-home-0",
+          "objects": [
+            {
+              "type": "image",
+              "cls": "o o-home-element_4",
+              "src": "/assets/23aa3e-Footer_background.webp",
+              "alt": "Mobile Roadworthy Inpection Service Toowoomba"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_8",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Mobile Roadworthy Inspections and Annual COI's in Toowoomba",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-group_5"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_21",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "We offer Roadworthy Inspections and COI's at your home and business premises for all types of vehicles and machinery including cars, trucks, caravans and trailers. Obtaining a vehicle Safety Certificate has never been easier. Our mobile inspection service is convenient, professional and covers the Toowoomba area.",
+                      "style": "color:rgb(92, 97, 92)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_95 btn",
+              "label": "Mobile Inspection Services",
+              "href": "/vehicle-safety-inspection-services",
+              "target": "_self"
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_93 btn",
+              "label": "No Obligation Free Quotes",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-2",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-element_5",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Safety and Roadworthy Certificates"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "In Queensland, a Roadworthy Certificate is now referred to as a Safety Certificate by the Department of Transport and Main Roads."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "We issue Safety Certificates after a vehicle passes a safety inspection. A Safety Certificate covers basic things and offers buyers better protection by ensuring that vehicles being offered for sale, disposal, new registration or re-registration are safe to operate."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "A roadworthy inspection includes things like:",
+                      "style": "color:rgb(51, 51, 51)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Seats and Restraints"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Lights and Electrical Equipment"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Body and Chassis"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Brakes"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Steering and Suspension"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Wheels and Tyres"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Windscreen and Windows"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Exhaust Emissions"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Certiﬁcates for private vehicle owners are valid for 2 months or 2,000km (whichever comes ﬁrst) from the date of issue."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-element_6",
+              "src": "/assets/45f94b-engine-oil-change-car-repair-service-station-2021-09-03-13-01-08-utc-600px.webp",
+              "alt": "Car roadworthy inspections toowoomba"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-element_9",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "We Come to You!"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "We’re mobile, so we will travel to your home or business premises to do a roadworthy inspection. We also have the ability to perform onsite vehicle repairs to correct any minor defects found during the course of your roadworthy inspection. This may eliminate the need to have your vehicle re-inspected at a later date if you choose to have the repairs performed elsewhere."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-4",
+          "objects": [
+            {
+              "type": "button",
+              "cls": "o o-home-element_10 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "/vehicle-safety-inspection-services": {
+      "key": "vehiclesafetyinspectionservices",
+      "seo": {
+        "title": "Vehicle Safety Inspection Services | Toowoomba",
+        "description": "Mobile Roadworthy's in Toowoomba offer a quick and convenient way to obtain roadworthy and other certificates of inspection for all types of vehicles and machinery. Call 0438 212 388 to arrange an onsite inspection.",
+        "canonical": "https://mobileroadworthytoowoomba.au/vehicle-safety-inspection-services"
+      },
+      "sections": [
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-0",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_25",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Mobile vehicle safety inspections and certificates"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_26",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Whether you need just one, or a fleet of vehicles checked, Mobile Roadworthy make it very easy and convenient for you to obtain your vehicle Safety Certificates and machinery Certificate of Inspections by offering professional mobile inspections at your premises or nominated location."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-2",
+          "objects": [
+            {
+              "type": "image",
+              "cls": "o o-vehiclesafetyinspectionservices-element_27",
+              "src": "/assets/35839e-inspect-motor.webp",
+              "alt": "about roadworthy certificates"
+            },
+            {
+              "type": "image",
+              "cls": "o o-vehiclesafetyinspectionservices-element_89",
+              "src": "/assets/201895-a-female-truck-driver-being-given-dispatch-orders-2021-08-29-09-05-32-utc-600px.webp",
+              "alt": "about certificates of inspection"
+            }
+          ]
+        },
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_34",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Safety and Roadworthy Certificates"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "You will need to display your Safety/Roadworthy Certificate on your registered light vehicle when:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Selling your car"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "list the vehicle for sale online"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "place the vehicle in public offering it for sale"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Unregistered, second hand and registered interstate vehicles must have a Safety Certificate as part of the registration process. This includes:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": " "
+                        },
+                        {
+                          "text": "Cars and light commercial vehicles up to and including 4.5t RGVM"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " "
+                        },
+                        {
+                          "text": "Motorbikes"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " "
+                        },
+                        {
+                          "text": "Caravans and trailers over .75t ATM up to and including 3.5t ATM"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " "
+                        },
+                        {
+                          "text": "Caravans and trailers over 3.5t ATM up to and including 10t ATM"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": " "
+                        },
+                        {
+                          "text": "Trucks over 4.50t gross vehicle mass (GVM) up to 61t"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_90",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Certificates of Inspection - COI"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Certificate of Inspection (COI) vehicles registered in Queensland may need to have a periodic or programmed inspection to check minimum vehicle safety standards."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "A COI is issued when the vehicle passes the inspection. Owners of registered COI vehicles must have a current COI at all times. You will not be able to renew your registration until you have a current COI, so it pays to plan to have your vehicle checked for defects and book the inspection before the expiry date."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "The vehicle must be presented in a clean condition and free of excessive grease to ensure the components can be inspected."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "The vehicle should be checked for defects and have any necessary repairs completed before presentation for a COI to prevent the need for a re-inspection."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-4",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_28",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "How long will the inspection take?"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Our Safety Certificate inspections take approximately 30 minutes. At the completion of the inspection, a detailed written report will be issued. If the vehicle fails the safety inspection, you have 14 days to rectify the problem and call us back out for a free re-inspection."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-vehiclesafetyinspectionservices-5",
+          "objects": [
+            {
+              "type": "button",
+              "cls": "o o-vehiclesafetyinspectionservices-element_29 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

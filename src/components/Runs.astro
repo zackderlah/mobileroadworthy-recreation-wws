@@ -1,0 +1,4 @@
+---
+const { runs } = Astro.props;
+---
+{runs.map((r) => (r.br ? <br /> : r.href ? <a href={r.href} target={r.target} style={r.style}>{r.text}</a> : <span style={r.style}>{r.text}</span>))}

@@ -1,0 +1,9 @@
+---
+import Obj from "./Obj.astro";
+const { site, path } = Astro.props;
+---
+<footer class="site-footer">
+  <section class="band band-footer">
+    {site.footer.map((o) => (<Obj o={o} path={path} />))}
+  </section>
+</footer>
