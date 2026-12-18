@@ -1,29 +1,5 @@
 # Recreation report — mobileroadworthy
 
-Source: https://mobileroadworthytoowoomba.au · Routes: /about-us, /contact, /, /vehicle-safety-inspection-services
+Source: https://mobileroadworthytoowoomba.au
 
-## Proof: original vs the site imported into WWS
-The repo was imported into WWS (Import from GitHub, public repo, no token), the draft's saved pages were rendered with WWS's own exporter
-(the same build Publish runs) and compared with the live original at 1440, 1280, 768, 390 px. Cells are the share of differing pixels
-(and the full-page height difference). Side-by-side images (original | WWS | difference) are kept with the migration runner under
-`runner/state/proof/`.
-
-| Route | 1440px | 1280px | 768px | 390px |
-|---|---|---|---|---|
-| /about-us | 1.1% (h +0.1%) | 1.3% (h +0.1%) | 0.4% (h +0%) | 0.8% (h +0%) |
-| /contact | 0.9% (h +0%) | 1% (h +0%) | 1.2% (h +0%) | 2.2% (h +0%) |
-| / | 1.2% (h +0.1%) | 1.3% (h +0.1%) | 2% (h +0%) | 2.4% (h +0%) |
-| /vehicle-safety-inspection-services | 1.5% (h +0%) | 4.6% (h +0%) | 1% (h +0%) | 1.2% (h +0%) |
-
-Largest height difference: 0.1%. Worst pixel difference: 4.6% (/vehicle-safety-inspection-services at 1280px).
-
-## Settings applied to the imported draft (not yet set by the importer)
-- Page background: transparent (negative-z section backdrops need it).
-- Desktop scale-up: 1.25 (the generator emits the 1440 design at 0.8x so WWS's 1024-px column scales back to the original size).
-- Menu: hamburger set per breakpoint where the original shows one.
-
-## Known differences (WWS limitations, not content problems)
-- Buttons with a transparent background and a border (outline buttons) lose their border and take WWS's default fill.
-- The hamburger icon renders smaller and grey in WWS than in the original.
-- Between 1024 and 1199 px WWS shows the desktop design where the original has its own layout.
-- Form submission is not wired (no endpoint).
+WWS import proof pending.
