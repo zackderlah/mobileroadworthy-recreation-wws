@@ -1,6 +1,6 @@
 # Recreation report — mobileroadworthy
 
-Source: https://mobileroadworthytoowoomba.au · Routes: /about-us, /contact, /, /vehicle-safety-inspection-services
+Source: https://mobileroadworthy.com.au · Routes: /about-us, /contact, /, /vehicle-safety-inspection-services
 
 ## Proof: original vs the site imported into WWS
 The repo was imported into WWS (Import from GitHub, public repo, no token), the draft's saved pages were rendered with WWS's own exporter
@@ -16,6 +16,13 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 | /vehicle-safety-inspection-services | 1.5% (h +0%) | 4.6% (h +0%) | 1% (h +0%) | 1.1% (h +0%) |
 
 Largest height difference: 0.1%. Worst pixel difference: 4.6% (/vehicle-safety-inspection-services at 1280px).
+
+## Checks beyond pixels
+- Every link and button clickable over its box and its text, with the pointer cursor; menu items navigate: pass
+- Every link on the original exists in WWS: **3 failing** (tel:0438212388 /about-us@390; tel:0438212388 /@390; tel:0438212388 /vehicle-safety-inspection-services@390)
+- Every text block on the original is present in WWS: pass
+- Hover states match the original: pass
+- Editor view (12 page/breakpoint views): **13 hidden, 16 out of bounds** (About Us Desktop; About Us Tablet; About Us Mobile; Contact Desktop; Contact Tablet); 9 sections show the editor's dark stage (transparent section on a transparent page)
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
