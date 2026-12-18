@@ -164,6 +164,10 @@
           "cls": "band b-aboutus-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-aboutus-0-fill"
+            },
+            {
               "type": "image",
               "cls": "o o-aboutus-element_13",
               "src": "/assets/5502d0-steve-inspecting-truck-2.webp",
@@ -174,6 +178,10 @@
         {
           "cls": "band b-aboutus-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-aboutus-1-fill"
+            },
             {
               "type": "box",
               "cls": "o o-aboutus-group_6"
@@ -265,6 +273,10 @@
         {
           "cls": "band b-contact-0",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-contact-0-fill"
+            },
             {
               "type": "text",
               "cls": "o o-contact-element_20",
@@ -663,6 +675,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-home-1-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-home-group_5"
             },
             {
@@ -699,6 +715,10 @@
         {
           "cls": "band b-home-2",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-home-2-fill"
+            },
             {
               "type": "text",
               "cls": "o o-home-element_5",
@@ -871,6 +891,10 @@
           "cls": "band b-home-3",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-home-3-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-home-element_9",
               "blocks": [
@@ -908,6 +932,10 @@
           "cls": "band b-home-4",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-home-4-fill"
+            },
+            {
               "type": "button",
               "cls": "o o-home-element_10 btn",
               "label": "Contact Us",
@@ -932,6 +960,10 @@
           "cls": "band b-vehiclesafetyinspectionservices-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-vehiclesafetyinspectionservices-0-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-vehiclesafetyinspectionservices-element_25",
               "blocks": [
@@ -952,6 +984,10 @@
           "cls": "band b-vehiclesafetyinspectionservices-1",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-vehiclesafetyinspectionservices-1-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-vehiclesafetyinspectionservices-element_26",
               "blocks": [
@@ -971,6 +1007,10 @@
         {
           "cls": "band b-vehiclesafetyinspectionservices-2",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-vehiclesafetyinspectionservices-2-fill"
+            },
             {
               "type": "image",
               "cls": "o o-vehiclesafetyinspectionservices-element_27",
@@ -1251,6 +1291,10 @@
           "cls": "band b-vehiclesafetyinspectionservices-3",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-vehiclesafetyinspectionservices-3-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-vehiclesafetyinspectionservices-element_28",
               "blocks": [
@@ -1287,6 +1331,10 @@
         {
           "cls": "band b-vehiclesafetyinspectionservices-4",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-vehiclesafetyinspectionservices-4-fill"
+            },
             {
               "type": "button",
               "cls": "o o-vehiclesafetyinspectionservices-element_29 btn",
