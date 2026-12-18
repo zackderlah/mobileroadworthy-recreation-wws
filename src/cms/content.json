@@ -982,12 +982,7 @@
               "cls": "o o-vehiclesafetyinspectionservices-element_89",
               "src": "/assets/201895-a-female-truck-driver-being-given-dispatch-orders-2021-08-29-09-05-32-utc-600px.webp",
               "alt": "about certificates of inspection"
-            }
-          ]
-        },
-        {
-          "cls": "band b-vehiclesafetyinspectionservices-3",
-          "objects": [
+            },
             {
               "type": "text",
               "cls": "o o-vehiclesafetyinspectionservices-element_34",
@@ -1253,7 +1248,7 @@
           ]
         },
         {
-          "cls": "band b-vehiclesafetyinspectionservices-4",
+          "cls": "band b-vehiclesafetyinspectionservices-3",
           "objects": [
             {
               "type": "text",
@@ -1290,7 +1285,7 @@
           ]
         },
         {
-          "cls": "band b-vehiclesafetyinspectionservices-5",
+          "cls": "band b-vehiclesafetyinspectionservices-4",
           "objects": [
             {
               "type": "button",
