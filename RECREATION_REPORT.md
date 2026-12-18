@@ -21,6 +21,7 @@ Largest height difference: 0.1%. Worst pixel difference: 4.6% (/vehicle-safety-i
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
 - Desktop scale-up: 1.25 (the generator emits the 1440 design at 0.8x so WWS's 1024-px column scales back to the original size).
 - Menu: hamburger set per breakpoint where the original shows one.
+- Hover states (button fill/text swaps) are rebuilt as a transparent hover button laid over the element, taken from the hover capture in the dump.
 
 ## Known differences (WWS limitations, not content problems)
 - Buttons with a border are rebuilt as a bordered box with the label as linked text (WWS's Button has no border), so they are no longer WWS Button objects.
