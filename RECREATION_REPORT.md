@@ -10,7 +10,7 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-us | 1.1% (h +0.1%) | 1.3% (h +0.1%) | 0.4% (h +0%) | 0.8% (h +0%) |
+| /about-us | 1.2% (h +0.1%) | 1.3% (h +0.1%) | 0.4% (h +0%) | 0.8% (h +0%) |
 | /contact | 0.9% (h +0%) | 1% (h +0%) | 1.2% (h +0%) | 2.2% (h +0%) |
 | / | 1.2% (h +0.1%) | 1.3% (h +0.1%) | 2% (h +0%) | 2.4% (h +0%) |
 | /vehicle-safety-inspection-services | 1.5% (h +0%) | 4.6% (h +0%) | 1% (h +0%) | 1.2% (h +0%) |
