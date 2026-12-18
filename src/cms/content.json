@@ -3,6 +3,20 @@
     "name": "Mobile Safety and Roadworthy Inspections Toowoomba",
     "header": [
       {
+        "type": "bgimage",
+        "cls": "o o-h-element_1",
+        "src": "/assets/247b00-mobile-roadworthys-edited-black-kydtqfaz.svg",
+        "alt": "",
+        "href": "/"
+      },
+      {
+        "type": "button",
+        "cls": "o o-h-element_86 btn",
+        "label": "0438 212 388",
+        "href": "tel:0438 212 388",
+        "target": "_self"
+      },
+      {
         "type": "menu",
         "cls": "o o-h-element_2",
         "items": [
@@ -24,20 +38,6 @@
           }
         ],
         "icon": "/assets/icon-986d6b2dc3.svg"
-      },
-      {
-        "type": "bgimage",
-        "cls": "o o-h-element_1",
-        "src": "/assets/247b00-mobile-roadworthys-edited-black-kydtqfaz.svg",
-        "alt": "",
-        "href": "/"
-      },
-      {
-        "type": "button",
-        "cls": "o o-h-element_86 btn",
-        "label": "0438 212 388",
-        "href": "tel:0438 212 388",
-        "target": "_self"
       }
     ],
     "footer": [
