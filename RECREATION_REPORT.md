@@ -18,7 +18,7 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 Largest height difference: 0.1%. Worst pixel difference: 4.6% (/vehicle-safety-inspection-services at 1280px).
 
 ## Settings applied to the imported draft (not yet set by the importer)
-- Page background: transparent (negative-z section backdrops need it).
+- Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
 - Desktop scale-up: 1.25 (the generator emits the 1440 design at 0.8x so WWS's 1024-px column scales back to the original size).
 - Menu: hamburger set per breakpoint where the original shows one.
 
