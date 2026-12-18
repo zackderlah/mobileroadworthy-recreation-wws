@@ -697,18 +697,44 @@
               ]
             },
             {
-              "type": "button",
-              "cls": "o o-home-element_95 btn",
-              "label": "Mobile Inspection Services",
-              "href": "/vehicle-safety-inspection-services",
-              "target": "_self"
+              "type": "box",
+              "cls": "o o-home-element_95__frame"
             },
             {
-              "type": "button",
-              "cls": "o o-home-element_93 btn",
-              "label": "No Obligation Free Quotes",
-              "href": "/contact",
-              "target": "_self"
+              "type": "box",
+              "cls": "o o-home-element_93__frame"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_95",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Mobile Inspection Services",
+                      "href": "/vehicle-safety-inspection-services",
+                      "style": "text-decoration:none;color:rgb(67, 170, 224)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_93",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "No Obligation Free Quotes",
+                      "href": "/contact",
+                      "style": "text-decoration:none;color:rgb(67, 170, 224)"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -936,11 +962,24 @@
               "cls": "o o-b-home-4-fill"
             },
             {
-              "type": "button",
-              "cls": "o o-home-element_10 btn",
-              "label": "Contact Us",
-              "href": "/contact",
-              "target": "_self"
+              "type": "box",
+              "cls": "o o-home-element_10__frame"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_10",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Contact Us",
+                      "href": "/contact",
+                      "style": "text-decoration:none"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1336,11 +1375,24 @@
               "cls": "o o-b-vehiclesafetyinspectionservices-4-fill"
             },
             {
-              "type": "button",
-              "cls": "o o-vehiclesafetyinspectionservices-element_29 btn",
-              "label": "Contact Us",
-              "href": "/contact",
-              "target": "_self"
+              "type": "box",
+              "cls": "o o-vehiclesafetyinspectionservices-element_29__frame"
+            },
+            {
+              "type": "text",
+              "cls": "o o-vehiclesafetyinspectionservices-element_29",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Contact Us",
+                      "href": "/contact",
+                      "style": "text-decoration:none"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
